@@ -64,14 +64,14 @@ function memberMessage(message = '', type = '') {
 }
 function openAccount() {
   if (!memberOverlay) return;
-  memberOverlay.classList.add('open');
+  memberOverlay.classList.add('is-open');
   memberOverlay.setAttribute('aria-hidden', 'false');
   document.body.style.overflow = 'hidden';
   refreshMemberSession();
 }
 function closeAccount() {
   if (!memberOverlay) return;
-  memberOverlay.classList.remove('open');
+  memberOverlay.classList.remove('is-open');
   memberOverlay.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = '';
 }
