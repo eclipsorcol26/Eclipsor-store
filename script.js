@@ -6,13 +6,13 @@ const STORE = {
   currencyCode: 'COP'
 };
 const products = [
-  {id:6,name:'Conjunto deportivo negro técnico',category:'ropa',price:299000,tag:'NUEVO',image:'assets/products/conjunto-negro-tech.webp',sizes:['Por confirmar'],colors:['Negro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
-  {id:1,name:'Conjunto deportivo azul eléctrico / negro',category:'ropa',price:299000,tag:'NUEVO',image:'assets/products/conjunto-azul-negro.webp',sizes:['Por confirmar'],colors:['Azul eléctrico / Negro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
-  {id:2,name:'Conjunto deportivo gris / carbón',category:'ropa',price:299000,tag:'NUEVO',image:'assets/products/conjunto-gris-carbon.webp',sizes:['Por confirmar'],colors:['Gris / Carbón'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
-  {id:3,name:'Conjunto deportivo gris / lima',category:'ropa',price:299000,tag:'NUEVO',image:'assets/products/conjunto-gris-lima.webp',sizes:['Por confirmar'],colors:['Gris / Lima / Negro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
-  {id:4,name:'Conjunto deportivo negro / rojo',category:'ropa',price:299000,tag:'NUEVO',image:'assets/products/conjunto-negro-rojo.webp',sizes:['Por confirmar'],colors:['Negro / Rojo'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
-  {id:5,name:'Conjunto deportivo gris claro',category:'ropa',price:299000,tag:'NUEVO',image:'assets/products/conjunto-gris-claro.webp',sizes:['Por confirmar'],colors:['Gris claro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
-  {id:7,name:'Conjunto deportivo negro / gris',category:'ropa',price:299000,tag:'NUEVO',image:'assets/products/conjunto-negro-gris.webp',sizes:['Por confirmar'],colors:['Negro / Gris'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'}
+  {id:6,name:'Conjunto deportivo negro técnico',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-negro-tech.webp',sizes:['Por confirmar'],colors:['Negro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
+  {id:1,name:'Conjunto deportivo azul eléctrico / negro',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-azul-negro.webp',sizes:['Por confirmar'],colors:['Azul eléctrico / Negro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
+  {id:2,name:'Conjunto deportivo gris / carbón',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-gris-carbon.webp',sizes:['Por confirmar'],colors:['Gris / Carbón'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
+  {id:3,name:'Conjunto deportivo gris / lima',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-gris-lima.webp',sizes:['Por confirmar'],colors:['Gris / Lima / Negro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
+  {id:4,name:'Conjunto deportivo negro / rojo',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-negro-rojo.webp',sizes:['Por confirmar'],colors:['Negro / Rojo'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
+  {id:5,name:'Conjunto deportivo gris claro',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-gris-claro.webp',sizes:['Por confirmar'],colors:['Gris claro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
+  {id:7,name:'Conjunto deportivo negro / gris',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-negro-gris.webp',sizes:['Por confirmar'],colors:['Negro / Gris'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'}
 ];
 // URL de imagen de respaldo para cualquier foto de catálogo que no cargue.
 const fallbackImage = 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80';
