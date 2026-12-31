@@ -106,7 +106,7 @@ const products = [
     image: 'conjunto-nike-gris-negro.webp.PNG',
     sizes: ['XL'],
     colors: ['Gris / Negro'],
-    note: 'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'
+    note: 'Incluye chaqueta y pantalón.'
   },
   {
     id: 10,
@@ -117,7 +117,7 @@ const products = [
     image: '%20conjunto-supreme-negro.webp.PNG',
     sizes: ['XL'],
     colors: ['Negro'],
-    note: 'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'
+    note: 'Incluye chaqueta y pantalón.'
   }
 ];
 
