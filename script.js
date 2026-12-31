@@ -16,6 +16,9 @@ const products = [
   {id:5,name:'Conjunto deportivo gris claro',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-gris-claro.webp',sizes:['Por confirmar'],colors:['Gris claro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
   {id:7,name:'Conjunto deportivo negro / gris',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-negro-gris.webp',sizes:['Por confirmar'],colors:['Negro / Gris'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
   {id:8,name:'Conjunto deportivo NOCTA gris carbón',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-nocta-gris-fondo-gris.jpg.PNG.jpg',sizes:['XXL (XL)','XL (L)','L (M)'],colors:['Gris carbón'],note:'Tallaje reducido. Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'}
+
+  {id:9,name:'Conjunto deportivo Nike gris / negro',category:'ropa',price:290000,tag:'NUEVO',image:'conjunto-nike-gris-negro.webp',sizes:['XL'],colors:['Gris / Negro'],note:'Incluye chaqueta y pantalón.'},
+  {id:10,name:'Conjunto deportivo Supreme negro',category:'ropa',price:290000,tag:'NUEVO',image:'conjunto-supreme-negro.webp',sizes:['XL'],colors:['Negro'],note:'Incluye chaqueta y pantalón.'},
 ];
 
 // URL de imagen de respaldo para cualquier foto de catálogo que no cargue.
