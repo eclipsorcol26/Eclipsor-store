@@ -183,6 +183,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-size: 22px;
 }
 
+/* PORTADA */
 .hero {
   height: 720px;
   min-height: 720px;
@@ -296,12 +297,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 .button:hover { transform: translateY(-2px); }
-
-.button-light {
-  background: #eee;
-  color: #090909;
-}
-
+.button-light { background: #eee; color: #090909; }
 .button-light:hover { background: #bcbcbc; }
 
 .button span,
@@ -312,6 +308,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero-index,
 .hero-bottom { display: none; }
 
+/* CATEGORÍAS */
 .section-wrap { padding: 72px 6%; }
 
 .section-heading {
@@ -415,27 +412,23 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 /* IMÁGENES DE CATEGORÍAS ECLIPSOR */
-
-
 .cat-sets {
-  background-image: url('category-conjuntos.jpg');
+  background-image: url('./category-conjuntos.jpg');
   background-size: cover;
   background-position: center top;
 }
 
-}
-
-}
-
 .cat-perfumes {
-  background-image: url('category-perfumes.jpg');
+  background-image: url('./category-perfumes.jpg');
+  background-size: cover;
+  background-position: center center;
 }
 
 .cat-caps {
   background-image: url('https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85');
 }
 
-/* SECCIÓN PRODUCTOS */
+/* PRODUCTOS */
 .products-section { padding-top: 10px; }
 
 .muted {
@@ -1036,7 +1029,7 @@ footer {
   }
 }
 
-/* PANTALLA DE CARGA */
+/* PANTALLA DE CARGA ECLIPSOR */
 .eclipsor-loader {
   position: fixed;
   inset: 0;
@@ -1129,6 +1122,7 @@ footer {
   .eclipsor-loader {
     animation: ecl-loader-exit .25s ease 1.1s forwards;
   }
+
   .eclipsor-loader-mark,
   .eclipsor-loader-shadow { animation: none; }
 }
@@ -1206,7 +1200,6 @@ footer {
   }
 
   .category-card strong { font-size: 38px; }
-
   .category-card span { font-size: 8px; }
 
   .product-grid {
@@ -1239,13 +1232,9 @@ footer {
   }
 
   .look-section { grid-template-columns: 1fr 1fr; }
-
   .look-photo { height: auto; }
-
   .look-content { padding: 85px 12%; }
-
   .look-content h2 { font-size: clamp(55px,6vw,82px); }
-
   .combo-card strong { font-size: 14px; }
 }
 
@@ -1259,6 +1248,7 @@ footer {
   .footer-main > div:last-child { grid-column: 2 / 4; }
 }
 
+/* AJUSTES MÓVILES */
 @media(max-width:650px) {
   .announcement { height: 42px; }
 
@@ -1270,7 +1260,6 @@ footer {
   }
 
   .header-actions { gap: 17px; }
-
   .menu-toggle { display: block; }
 
   .hero {
@@ -1326,7 +1315,6 @@ footer {
   }
 
   .category-card strong { font-size: 31px; }
-
   .category-card span { font-size: 7px; }
 
   .products-section { padding-top: 10px; }
@@ -1342,13 +1330,10 @@ footer {
   }
 
   .product-image { height: clamp(185px,55vw,290px); }
-
   .product-actions { grid-template-columns: 1fr; }
 
   .look-section { grid-template-columns: 1fr; }
-
   .look-photo { height: 340px; }
-
   .look-content { padding: 55px 7%; }
 
   .trust-section {
