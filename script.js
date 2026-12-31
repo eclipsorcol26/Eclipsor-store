@@ -15,7 +15,7 @@ const products = [
   {id:4,name:'Conjunto deportivo negro / rojo',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-negro-rojo.webp',sizes:['Por confirmar'],colors:['Negro / Rojo'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
   {id:5,name:'Conjunto deportivo gris claro',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-gris-claro.webp',sizes:['Por confirmar'],colors:['Gris claro'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
   {id:7,name:'Conjunto deportivo negro / gris',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-negro-gris.webp',sizes:['Por confirmar'],colors:['Negro / Gris'],note:'Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'},
-  {id:8,name:'Conjunto deportivo NOCTA gris carbón',category:'ropa',price:290000,tag:'NUEVO',image:'conjunto-nocta-gris-fondo-gris.jpg.PNG.jpg',sizes:['XXL (XL)','XL (L)','L (M)'],colors:['Gris carbón'],note:'Tallaje reducido. Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'}
+  {id:8,name:'Conjunto deportivo NOCTA gris carbón',category:'ropa',price:299000,tag:'NUEVO',image:'conjunto-nocta-gris-fondo-gris.jpg.PNG.jpg',sizes:['XXL (XL)','XL (L)','L (M)'],colors:['Gris carbón'],note:'Tallaje reducido. Incluye chaqueta y pantalón. Tenis solo decorativos; no incluidos.'}
 ];
 
 // URL de imagen de respaldo para cualquier foto de catálogo que no cargue.
