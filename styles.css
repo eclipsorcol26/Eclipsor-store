@@ -415,8 +415,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 /* IMÁGENES DE CATEGORÍAS ECLIPSOR */
+
 .cat-sets {
   background-image: url('category-conjuntos.jpg');
+  background-size: cover;
+  background-position: center 18%;
+}
+
 }
 
 .cat-perfumes {
