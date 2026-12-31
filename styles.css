@@ -412,7 +412,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* TENIS - NIKE DN8 NEGROS */
 
 .cat-shoes {
-  background-image: url('./category-tenis.png');
+  background-image: url('./category-tenis.PNG');
   background-size: cover;
   background-position: center center;
 }
