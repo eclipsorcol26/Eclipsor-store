@@ -420,7 +420,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* ACCESORIOS - RELOJES */
 
 .cat-accessories {
-  background-image: url('./category-accesorios.png');
+  background-image: url('./category-accesorios.PNG');
   background-size: cover;
   background-position: center center;
 }
