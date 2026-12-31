@@ -401,7 +401,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-style: normal;
 }
 
-/* ROPA: MODELO CON CAMISETA */
+/* ROPA */
 
 .cat-clothes {
   background-image: url('./category-ropa.webp');
@@ -409,10 +409,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background-position: center 30%;
 }
 
-/* TENIS */
+/* TENIS - NIKE DN8 NEGROS */
 
 .cat-shoes {
-  background-image: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=85');
+  background-image: url('./category-tenis.png');
+  background-size: cover;
+  background-position: center center;
 }
 
 /* ACCESORIOS */
@@ -437,7 +439,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background-position: center center;
 }
 
-/* GORRAS: NUEVA GORRA MORADA */
+/* GORRAS */
 
 .cat-caps {
   background-image: url('./category-gorras.webp');
