@@ -420,7 +420,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* ACCESORIOS */
 
 .cat-accessories {
-  background-image: url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=85');
+  background-image: url('./category-accesorios.png');
+  background-size: cover;
+  background-position: center center;
 }
 
 /* CONJUNTOS */
