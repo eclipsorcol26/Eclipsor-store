@@ -184,6 +184,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 /* PORTADA */
+
 .hero {
   height: 720px;
   min-height: 720px;
@@ -309,6 +310,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero-bottom { display: none; }
 
 /* CATEGORÍAS */
+
 .section-wrap { padding: 72px 6%; }
 
 .section-heading {
@@ -399,24 +401,35 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-style: normal;
 }
 
+/* ROPA: MODELO CON CAMISETA */
+
 .cat-clothes {
-  background-image: url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=85');
+  background-image: url('./category-ropa.webp');
+  background-size: cover;
+  background-position: center 30%;
 }
+
+/* TENIS */
 
 .cat-shoes {
   background-image: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=85');
 }
 
+/* ACCESORIOS */
+
 .cat-accessories {
   background-image: url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=85');
 }
 
-/* IMÁGENES DE CATEGORÍAS ECLIPSOR */
+/* CONJUNTOS */
+
 .cat-sets {
   background-image: url('./category-conjuntos.jpg');
   background-size: cover;
   background-position: center top;
 }
+
+/* PERFUMES */
 
 .cat-perfumes {
   background-image: url('./category-perfumes.jpg');
@@ -424,11 +437,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background-position: center center;
 }
 
+/* GORRAS: NUEVA GORRA MORADA */
+
 .cat-caps {
-  background-image: url('https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85');
+  background-image: url('./category-gorras.webp');
+  background-size: cover;
+  background-position: center center;
 }
 
 /* PRODUCTOS */
+
 .products-section { padding-top: 10px; }
 
 .muted {
@@ -584,6 +602,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .small-action:hover { border-color: #fff; }
 
 /* COMBOS */
+
 .look-section {
   min-height: 550px;
   display: grid;
@@ -656,6 +675,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .combo-price b { font-size: 16px; }
 
 /* CONFIANZA */
+
 .trust-section {
   display: grid;
   grid-template-columns: 1fr;
@@ -713,6 +733,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 /* FOOTER */
+
 footer {
   border-top: 1px solid #222;
   padding: 50px 7% 20px;
@@ -775,6 +796,7 @@ footer {
 .footer-bottom a { color: #888; }
 
 /* CARRITO */
+
 .drawer-backdrop {
   position: fixed;
   inset: 0;
@@ -943,6 +965,7 @@ footer {
 }
 
 /* WHATSAPP EN COMPRAS */
+
 .buy-whatsapp {
   display: inline-flex;
   align-items: center;
@@ -972,6 +995,7 @@ footer {
 }
 
 /* BOTÓN FLOTANTE WHATSAPP */
+
 .floating-whatsapp {
   position: fixed;
   right: 18px;
@@ -1030,6 +1054,7 @@ footer {
 }
 
 /* PANTALLA DE CARGA ECLIPSOR */
+
 .eclipsor-loader {
   position: fixed;
   inset: 0;
@@ -1128,6 +1153,7 @@ footer {
 }
 
 /* AJUSTES PARA PANTALLAS GRANDES */
+
 @media(min-width:651px) {
   .announcement {
     height: 30px;
@@ -1249,6 +1275,7 @@ footer {
 }
 
 /* AJUSTES MÓVILES */
+
 @media(max-width:650px) {
   .announcement { height: 42px; }
 
