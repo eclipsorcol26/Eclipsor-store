@@ -1,4 +1,5 @@
 
+
 // ECLIPSOR - CATÁLOGO Y FUNCIONES DE LA TIENDA
 
 const STORE = {
@@ -12,7 +13,7 @@ const products = [
   {
     id: 6,
     name: 'Conjunto deportivo negro técnico',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: 'conjunto-negro-tech.webp',
@@ -23,7 +24,7 @@ const products = [
   {
     id: 1,
     name: 'Conjunto deportivo azul eléctrico / negro',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: 'conjunto-azul-negro.webp',
@@ -34,7 +35,7 @@ const products = [
   {
     id: 2,
     name: 'Conjunto deportivo gris / carbón',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: 'conjunto-gris-carbon.webp',
@@ -45,7 +46,7 @@ const products = [
   {
     id: 3,
     name: 'Conjunto deportivo gris / lima',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: 'conjunto-gris-lima.webp',
@@ -56,7 +57,7 @@ const products = [
   {
     id: 4,
     name: 'Conjunto deportivo negro / rojo',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: 'conjunto-negro-rojo.webp',
@@ -67,7 +68,7 @@ const products = [
   {
     id: 5,
     name: 'Conjunto deportivo gris claro',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: 'conjunto-gris-claro.webp',
@@ -78,7 +79,7 @@ const products = [
   {
     id: 7,
     name: 'Conjunto deportivo negro / gris',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: 'conjunto-negro-gris.webp',
@@ -89,7 +90,7 @@ const products = [
   {
     id: 8,
     name: 'Conjunto deportivo NOCTA gris carbón',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: 'conjunto-nocta-gris-fondo-gris.jpg.PNG.jpg',
@@ -100,7 +101,7 @@ const products = [
   {
     id: 9,
     name: 'Conjunto deportivo Nike gris / negro',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: 'conjunto-nike-gris-negro.webp.PNG',
@@ -111,7 +112,7 @@ const products = [
   {
     id: 10,
     name: 'Conjunto deportivo Supreme negro',
-    category: 'ropa',
+    category: 'conjuntos',
     price: 299000,
     tag: 'NUEVO',
     image: '%20conjunto-supreme-negro.webp.PNG',
